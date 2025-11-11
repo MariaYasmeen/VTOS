@@ -1,0 +1,13 @@
+{
+  "name": "virtual-tryon",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start:frontend": "npm --prefix app/frontend run dev",
+    "start:backend": "npm --prefix app/backend run dev",
+    "dev": "concurrently \"npm --prefix app/frontend run dev\" \"npm --prefix app/backend run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
